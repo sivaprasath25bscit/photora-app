@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3792792] - 2026-12-31 11:39:00 IST
+
+- **Progression**: `e26eae4` --> `d64ca1b` --> `3792792`
+- **Old Commit Hash**: `e26eae4`
+- **New Commit Hash**: `3792792`
+- **Timestamp (IST)**: `2026-12-31 11:39:00 IST`
+- **Commit Message**: `feat(ui): add Privacy and Street Photography rules screen`
+
+### Progression Summary
+Added `StreetPrivacyScreen` uniting Prompt 3 (Public Privacy Rules) and Prompt 4 (Street Photography Rules) via a `SegmentedButton`.
+Included an expectation-of-privacy zone comparison card for open vs. private spaces.
+Included a golden-rule ethics callout card for candid street photography.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [e26eae4] - 2026-12-31 11:38:00 IST
 
 - **Progression**: `b5c58c1` --> `dbe37ee` --> `e26eae4`
