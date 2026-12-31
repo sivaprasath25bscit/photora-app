@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f9c4c3d] - 2026-12-31 11:33:00 IST
+
+- **Progression**: `3c2d1a7` --> `f14faee` --> `f9c4c3d`
+- **Old Commit Hash**: `3c2d1a7`
+- **New Commit Hash**: `f9c4c3d`
+- **Timestamp (IST)**: `2026-12-31 11:33:00 IST`
+- **Commit Message**: `feat(models): add GuideItem and ChecklistItem models`
+
+### Progression Summary
+Added `GuideSection` (Rules, Rights, Privacy, Street) and `RuleStatus` (Allowed, Permit / Caution, Restricted) enums.
+Created immutable `GuideItem` with search matching, legal references, Do/Don't lists, and tags.
+Created `ChecklistItem` for the interactive pre-shoot legal and privacy checklist.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [3c2d1a7] - 2026-12-31 11:32:00 IST
 
 - **Progression**: `6ca635c` --> `c15a803` --> `3c2d1a7`
