@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ebe9d96] - 2026-12-31 11:26:00 IST
+
+- **Progression**: `a95a8d8` --> `ebe9d96`
+- **Old Commit Hash**: `a95a8d8`
+- **New Commit Hash**: `ebe9d96`
+- **Timestamp (IST)**: `2026-12-31 11:26:00 IST`
+- **Commit Message**: `chore(git): merge origin/main into main`
+
+### Progression Summary
+Merged the remote `origin/main` branch (`8e33c93`) into local `main` using `--allow-unrelated-histories`.
+Resolved the add/add conflict on `README.md` by retaining the local template structure for upcoming Photora docs.
+Prepared the repository history for clean fast-forward pushes without force-pushing.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains untracked and excluded from Git commits.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
