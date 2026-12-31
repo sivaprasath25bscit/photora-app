@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2df4829] - 2026-12-31 11:40:00 IST
+
+- **Progression**: `3792792` --> `28b030a` --> `2df4829`
+- **Old Commit Hash**: `3792792`
+- **New Commit Hash**: `2df4829`
+- **Timestamp (IST)**: `2026-12-31 11:40:00 IST`
+- **Commit Message**: `feat(ui): add Saved bookmarks and interactive checklist screen`
+
+### Progression Summary
+Added `SavedScreen` displaying offline bookmarked guides with quick unsave and detail sheet access.
+Integrated the interactive pre-shoot legal and privacy checklist with progress bar and reset control.
+Added a helpful empty state when no guides are bookmarked yet.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [3792792] - 2026-12-31 11:39:00 IST
 
 - **Progression**: `e26eae4` --> `d64ca1b` --> `3792792`
