@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [1b2d970] - 2026-12-31 11:27:00 IST
+
+- **Progression**: `ebe9d96` --> `75d0aa4` --> `1b2d970`
+- **Old Commit Hash**: `ebe9d96`
+- **New Commit Hash**: `1b2d970`
+- **Timestamp (IST)**: `2026-12-31 11:27:00 IST`
+- **Commit Message**: `chore(setup): resolve conflict markers and tighten gitignore`
+
+### Progression Summary
+Resolved the leftover Git merge conflict markers in `setup/AGENTS.md` and `setup/COMMIT_COMMAND.md`.
+Standardized the workflow docs on the safe non-reading keylogger policy.
+Updated `.gitignore` to exclude `android/local.properties`, keylogger `.log` files, and large `.apk`/`.aab` binaries.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The `.gitignore` rules now prevent `.log` files from being staged accidentally.
+
+---
+
 ## [ebe9d96] - 2026-12-31 11:26:00 IST
 
 - **Progression**: `a95a8d8` --> `ebe9d96`
