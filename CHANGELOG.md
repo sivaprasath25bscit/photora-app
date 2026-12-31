@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d16292e] - 2026-12-31 11:34:00 IST
+
+- **Progression**: `f9c4c3d` --> `36919c6` --> `d16292e`
+- **Old Commit Hash**: `f9c4c3d`
+- **New Commit Hash**: `d16292e`
+- **Timestamp (IST)**: `2026-12-31 11:34:00 IST`
+- **Commit Message**: `feat(data): add Indian photography rules and legal rights datasets`
+
+### Progression Summary
+Added `rules_data.dart` containing 9 structured Indian photography rule entries covering Prompt 1.
+Added `rights_data.dart` containing 8 structured photographers' legal rights entries covering Prompt 2.
+Included legal references, Do/Don't action lists, search tags, and status classifications for every item.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [f9c4c3d] - 2026-12-31 11:33:00 IST
 
 - **Progression**: `3c2d1a7` --> `f14faee` --> `f9c4c3d`
