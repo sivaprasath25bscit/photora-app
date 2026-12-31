@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [63e6782] - 2026-12-31 11:28:00 IST
+
+- **Progression**: `1b2d970` --> `5db0094` --> `63e6782`
+- **Old Commit Hash**: `1b2d970`
+- **New Commit Hash**: `63e6782`
+- **Timestamp (IST)**: `2026-12-31 11:28:00 IST`
+- **Commit Message**: `docs(prompts): add Photora specification and prompts 1-3`
+
+### Progression Summary
+Replaced placeholder `PROMPT.md` with the Photora app specification and links to the three captured user prompts.
+Added `docs/prompts/prompt-01-photography-rules-india.md`, `prompt-02-photographers-legal-rights.md`, and `prompt-03-privacy-rules-public-places.md`.
+Established the general informational disclaimer required across the app's legal reference content.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [1b2d970] - 2026-12-31 11:27:00 IST
 
 - **Progression**: `ebe9d96` --> `75d0aa4` --> `1b2d970`
