@@ -14,6 +14,8 @@
    Saved in [`docs/prompts/prompt-02-photographers-legal-rights.md`](docs/prompts/prompt-02-photographers-legal-rights.md)
 3. **Prompt 3 — Explain privacy rules in public places**  
    Saved in [`docs/prompts/prompt-03-privacy-rules-public-places.md`](docs/prompts/prompt-03-privacy-rules-public-places.md)
+4. **Prompt 4 — Teach street photography rules**  
+   Saved in [`docs/prompts/prompt-04-street-photography-rules.md`](docs/prompts/prompt-04-street-photography-rules.md)
 
 ## Workflow Rules
 

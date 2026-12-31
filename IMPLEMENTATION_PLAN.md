@@ -5,12 +5,13 @@ Build **Photora**, an offline-first Flutter mobile application that helps photog
 1. **Photographic Rules in India** (Prompt 1)
 2. **Photographers' Basic Legal Rights** (Prompt 2)
 3. **Privacy Rules in Public Places** (Prompt 3)
+4. **Street Photography Rules** (Prompt 4)
 
 ## Navigation Structure (5 Destinations)
-1. **Home** — Overview hero card, quick stats, scenario status chips ("Allowed", "Permit / Caution", "Restricted"), featured highlights, theme toggle, and legal disclaimer.
+1. **Home** — Overview hero card, quick stats, scenario status chips ("Allowed", "Permit / Caution", "Restricted"), featured highlights across all 4 prompts, theme toggle, and legal disclaimer.
 2. **Rules** — Searchable & filterable Indian photography rules with status badges, governing laws, and detailed Do/Don't bottom sheets.
 3. **Rights** — Photographers' core legal rights with actionable "Know Your Right" tips, limits, and bookmarking.
-4. **Privacy** — Privacy rules in public places (Article 21, expectation of privacy zones, BNS/IT Act, minors/POCSO, commercial vs editorial releases, defamation, and etiquette).
+4. **Street** — Combined **Privacy in Public Places** & **Street Photography Rules** guide (mode switch between Privacy Rules & Street Ethics, expectation of privacy zones, BNS/IT Act, minors/POCSO, and handling confrontations).
 5. **Saved** — Offline bookmarked guides plus an interactive **Pre-Shoot Legal & Privacy Checklist** with completion progress.
 
 ## Architecture & File Layout (`Source-Code/lib/`)
