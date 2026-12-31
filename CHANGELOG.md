@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [fda720b] - 2026-12-31 11:41:00 IST
+
+- **Progression**: `2df4829` --> `5b44fde` --> `fda720b`
+- **Old Commit Hash**: `2df4829`
+- **New Commit Hash**: `fda720b`
+- **Timestamp (IST)**: `2026-12-31 11:41:00 IST`
+- **Commit Message**: `feat(app): wire Photora navigation shell and remove starter screens`
+
+### Progression Summary
+Replaced `RainWaterApp` with `PhotoraApp` wired to `PhotoraStorage` and 5-tab `NavigationBar` (Home, Rules, Rights, Street, Saved).
+Updated `main.dart` to initialize `SharedPreferences` storage cleanly before launching the app.
+Added live bookmark count badge on the Saved tab and removed the four old `rainwater_calculator` starter screens.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [2df4829] - 2026-12-31 11:40:00 IST
 
 - **Progression**: `3792792` --> `28b030a` --> `2df4829`
