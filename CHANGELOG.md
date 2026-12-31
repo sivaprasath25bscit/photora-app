@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b5c58c1] - 2026-12-31 11:37:00 IST
+
+- **Progression**: `d4df7a7` --> `12a0b56` --> `b5c58c1`
+- **Old Commit Hash**: `d4df7a7`
+- **New Commit Hash**: `b5c58c1`
+- **Timestamp (IST)**: `2026-12-31 11:37:00 IST`
+- **Commit Message**: `feat(ui): add StatusBadge, GuideCard, detail sheet, and disclaimer`
+
+### Progression Summary
+Added `StatusBadge` for Allowed, Permit / Caution, and Restricted rule indicators.
+Added `GuideCard` with bookmark toggles and optional section labels for saved/search views.
+Added `showGuideDetailSheet` draggable bottom sheet with Do/Don't action lists and `DisclaimerBanner`.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [d4df7a7] - 2026-12-31 11:36:00 IST
 
 - **Progression**: `f166c51` --> `c3a85f6` --> `d4df7a7`
