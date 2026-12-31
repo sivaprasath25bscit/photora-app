@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2563EB" />
+  <title>Photora — Photography Legal Awareness AI Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- AUTH VIEW -->
+  <div id="auth-view" class="auth-shell">
+    <div class="auth-layout">
+      <!-- Brand / Welcome Panel -->
+      <aside class="auth-brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+            <circle cx="12" cy="13" r="3" />
+          </svg>
+        </div>
+        <h1>Photora AI</h1>
+        <p class="auth-tagline">
+          Your simple, friendly guide to photography laws, privacy, consent, copyright, and safe shooting in India.
+        </p>
+
+        <ul class="auth-highlights">
+          <li>
+            <span class="dot"></span>
+            Plain-language answers on 20+ photography law topics
+          </li>
+          <li>
+            <span class="dot"></span>
+            Covers malls, railways, airports, drones, police &amp; copyright
+          </li>
+          <li>
+            <span class="dot"></span>
+            Interactive MCQ practice quiz to test your awareness
+          </li>
+        </ul>
+
+        <p class="auth-disclaimer-mini">
+          Educational guidance only — not formal legal advice.
+        </p>
+      </aside>
+
+      <!-- Auth Card -->
+      <main class="auth-card" aria-live="polite">
+        <!-- Mobile Compact Brand -->
+        <div class="mobile-brand">
+          <div class="brand-logo small" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+              <circle cx="12" cy="13" r="3" />
+            </svg>
+          </div>
+          <span>Photora AI</span>
+        </div>
+
+        <!-- Alert Message Box -->
+        <div id="auth-alert" class="alert hidden" role="alert"></div>
+
+        <!-- LOGIN PANEL -->
+        <section id="login-panel" class="auth-panel">
+          <header class="panel-header">
+            <h2>Welcome back</h2>
+            <p>Sign in to continue to your AI Legal Assistant</p>
+          </header>
+
+          <form id="login-form" novalidate>
+            <div class="field">
+              <label for="login-email">Email address</label>
+              <input
+                id="login-email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="login-password">Password</label>
+                <button type="button" class="link-btn" data-switch="forgot">
+                  Forgot password?
+                </button>
+              </div>
+              <div class="password-wrap">
+                <input
+                  id="login-password"
+                  type="password"
+                  placeholder="Enter your password"
+                  autocomplete="current-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-pw"
+                  data-target="login-password"
+                  aria-label="Toggle password visibility"
+                >
+                  Show
+                </button>
+              </div>
+            </div>
+
+            <label class="checkbox-row">
+              <input id="remember-me" type="checkbox" checked />
+              <span>Keep me signed in on this device</span>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Log in
+            </button>
+          </form>
+
+          <div class="divider"><span>or</span></div>
+
+          <button type="button" id="google-login-btn" class="btn btn-google btn-full">
+            <svg viewBox="0 0 24 24" class="google-icon" aria-hidden="true">
+              <path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.83z" />
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.08.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.27v3.1A12 12 0 0 0 12 24z" />
+              <path fill="#FBBC05" d="M5.28 14.3A7.2 7.2 0 0 1 4.9 12c0-.8.14-1.57.38-2.3V6.6H1.27A12 12 0 0 0 0 12c0 1.94.46 3.77 1.27 5.4l4.01-3.1z" />
+              <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.6l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75z" />
+            </svg>
+            Continue with Google
+          </button>
+
+          <p class="switch-text">
+            Don't have an account?
+            <button type="button" class="link-btn strong" data-switch="signup">
+              Create account
+            </button>
+          </p>
+        </section>
+
+        <!-- SIGNUP PANEL -->
+        <section id="signup-panel" class="auth-panel hidden">
+          <header class="panel-header">
+            <h2>Create account</h2>
+            <p>Start asking photography legal awareness questions</p>
+          </header>
+
+          <form id="signup-form" novalidate>
+            <div class="field">
+              <label for="signup-name">Full name</label>
+              <input
+                id="signup-name"
+                type="text"
+                placeholder="Sivaprasath"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="signup-email">Email address</label>
+              <input
+                id="signup-email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="signup-password">Password</label>
+              <div class="password-wrap">
+                <input
+                  id="signup-password"
+                  type="password"
+                  placeholder="At least 6 characters"
+                  autocomplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-pw"
+                  data-target="signup-password"
+                  aria-label="Toggle password visibility"
+                >
+                  Show
+                </button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="signup-confirm">Confirm password</label>
+              <input
+                id="signup-confirm"
+                type="password"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Create account
+            </button>
+          </form>
+
+          <p class="switch-text">
+            Already have an account?
+            <button type="button" class="link-btn strong" data-switch="login">
+              Log in
+            </button>
+          </p>
+        </section>
+
+        <!-- FORGOT PASSWORD PANEL -->
+        <section id="forgot-panel" class="auth-panel hidden">
+          <header class="panel-header">
+            <h2>Reset password</h2>
+            <p>Enter your account email to reset your local password</p>
+          </header>
+
+          <form id="forgot-form" novalidate>
+            <div class="field">
+              <label for="forgot-email">Email address</label>
+              <input
+                id="forgot-email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="forgot-new-pw">New password (demo local reset)</label>
+              <div class="password-wrap">
+                <input
+                  id="forgot-new-pw"
+                  type="password"
+                  placeholder="At least 6 characters"
+                  autocomplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-pw"
+                  data-target="forgot-new-pw"
+                  aria-label="Toggle password visibility"
+                >
+                  Show
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Reset password
+            </button>
+          </form>
+
+          <p class="switch-text">
+            Remembered your password?
+            <button type="button" class="link-btn strong" data-switch="login">
+              Back to log in
+            </button>
+          </p>
+        </section>
+
+        <p class="demo-note">
+          Local browser demo — accounts are stored safely in your device's <code>localStorage</code> with no external server.
+        </p>
+      </main>
+    </div>
+  </div>
+
+  <!-- GOOGLE DEMO ACCOUNT MODAL -->
+  <div id="google-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="google-modal-title">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <svg viewBox="0 0 24 24" class="google-icon" aria-hidden="true">
+          <path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.83z" />
+          <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.08.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.27v3.1A12 12 0 0 0 12 24z" />
+          <path fill="#FBBC05" d="M5.28 14.3A7.2 7.2 0 0 1 4.9 12c0-.8.14-1.57.38-2.3V6.6H1.27A12 12 0 0 0 0 12c0 1.94.46 3.77 1.27 5.4l4.01-3.1z" />
+          <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.6l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75z" />
+        </svg>
+        <h3 id="google-modal-title">Continue with Google (Demo)</h3>
+      </div>
+      <p class="modal-sub">
+        Pick a demo profile or enter your Google email to preview instant sign-in (local demo, no real OAuth token).
+      </p>
+      <div class="google-accounts">
+        <button type="button" class="google-account-btn" data-g-name="Photora Student" data-g-email="student@photora.demo">
+          <span class="avatar blue">PS</span>
+          <span class="acct-info">
+            <strong>Photora Student</strong>
+            <small>student@photora.demo</small>
+          </span>
+        </button>
+        <button type="button" class="google-account-btn" data-g-name="Street Photographer" data-g-email="creator@photora.demo">
+          <span class="avatar navy">SP</span>
+          <span class="acct-info">
+            <strong>Street Photographer</strong>
+            <small>creator@photora.demo</small>
+          </span>
+        </button>
+      </div>
+      <form id="google-custom-form" class="google-custom">
+        <input id="google-custom-email" type="email" placeholder="Or type another email@gmail.com" />
+        <button type="submit" class="btn btn-primary">Use</button>
+      </form>
+      <button type="button" class="btn btn-ghost btn-full" data-close-modal="true">Cancel</button>
+    </div>
+  </div>
+
+  <!-- APP VIEW (AI ASSISTANT + QUIZ) -->
+  <div id="app-view" class="app-shell hidden">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" id="menu-btn" class="icon-btn mobile-only" aria-label="Open topics menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <div class="brand-inline">
+          <div class="brand-logo tiny" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+              <circle cx="12" cy="13" r="3" />
+            </svg>
+          </div>
+          <div>
+            <strong>Photora AI</strong>
+            <span class="sub-label">Legal Awareness Assistant</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="mode-tabs" role="tablist" aria-label="Workspace mode">
+        <button type="button" class="tab-btn active" data-tab="chat" role="tab" aria-selected="true">
+          AI Chat
+        </button>
+        <button type="button" class="tab-btn" data-tab="quiz" role="tab" aria-selected="false">
+          Quick Quiz
+        </button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="user-pill" title="Signed in account">
+          <span id="user-avatar" class="avatar tiny-avatar">U</span>
+          <span id="user-name" class="user-name">User</span>
+        </div>
+        <button type="button" id="logout-btn" class="btn btn-outline btn-sm">Log out</button>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="workspace">
+      <!-- Sidebar Backdrop (mobile) -->
+      <div id="sidebar-backdrop" class="sidebar-backdrop hidden"></div>
+
+      <!-- Topics Sidebar -->
+      <aside id="topics-sidebar" class="sidebar" aria-label="Quick photography law topics">
+        <div class="sidebar-head">
+          <h3>Quick Topics</h3>
+          <button type="button" id="close-sidebar-btn" class="icon-btn mobile-only" aria-label="Close topics menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <input
+          id="topic-search"
+          type="search"
+          class="sidebar-search"
+          placeholder="Search topics..."
+          aria-label="Search photography law topics"
+        />
+
+        <div id="topics-list" class="topics-list"></div>
+
+        <div class="sidebar-footer">
+          <button type="button" id="clear-chat-btn" class="btn btn-ghost btn-full btn-sm">
+            Clear chat history
+          </button>
+          <p class="sidebar-helplines">
+            <strong>India Helplines:</strong><br />
+            Emergency: <strong>112</strong> &middot; Childline: <strong>1098</strong><br />
+            Cyber Fraud: <strong>1930</strong> &middot; cybercrime.gov.in
+          </p>
+        </div>
+      </aside>
+
+      <!-- Content Area -->
+      <main class="main-panel">
+        <!-- Disclaimer Banner -->
+        <div class="disclaimer-bar">
+          <strong>Educational Guide:</strong> Answers explain Indian photography rules in simple language and are <em>not formal legal advice</em>. Always check live signage and permits.
+        </div>
+
+        <!-- CHAT TAB -->
+        <section id="chat-section" class="tab-panel">
+          <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+
+          <div class="quick-chips" id="quick-chips"></div>
+
+          <form id="chat-form" class="composer" autocomplete="off">
+            <input
+              id="chat-input"
+              type="text"
+              placeholder="Ask any photography law question (e.g. Can mall security delete my photos?)"
+              aria-label="Ask a photography legal question"
+              required
+            />
+            <button type="submit" class="btn btn-primary send-btn" aria-label="Send message">
+              <span>Ask</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 2L11 13" />
+                <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+              </svg>
+            </button>
+          </form>
+        </section>
+
+        <!-- QUIZ TAB -->
+        <section id="quiz-section" class="tab-panel hidden">
+          <div class="quiz-container">
+            <div class="quiz-header">
+              <div>
+                <h2>Legal Awareness Quick Quiz</h2>
+                <p>Test your knowledge of Indian photography laws, privacy, and copyright.</p>
+              </div>
+              <div class="quiz-score-badge" id="quiz-score-badge">Score: 0 / 0</div>
+            </div>
+            <div id="quiz-body" class="quiz-card"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="knowledge.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
