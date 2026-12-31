@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3c2d1a7] - 2026-12-31 11:32:00 IST
+
+- **Progression**: `6ca635c` --> `c15a803` --> `3c2d1a7`
+- **Old Commit Hash**: `6ca635c`
+- **New Commit Hash**: `3c2d1a7`
+- **Timestamp (IST)**: `2026-12-31 11:32:00 IST`
+- **Commit Message**: `docs(prompts): add prompt 4 street photography rules`
+
+### Progression Summary
+Added `docs/prompts/prompt-04-street-photography-rules.md` covering location awareness, candid ethics, vulnerable moments, confrontation handling, and commercial publishing.
+Updated `PROMPT.md` and `IMPLEMENTATION_PLAN.md` to include Street Photography Rules alongside Privacy Rules in the app's **Street** tab.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [6ca635c] - 2026-12-31 11:31:00 IST
 
 - **Progression**: `44dbff3` --> `f86fb05` --> `6ca635c`
