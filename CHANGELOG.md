@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f166c51] - 2026-12-31 11:35:00 IST
+
+- **Progression**: `d16292e` --> `8667412` --> `f166c51`
+- **Old Commit Hash**: `d16292e`
+- **New Commit Hash**: `f166c51`
+- **Timestamp (IST)**: `2026-12-31 11:35:00 IST`
+- **Commit Message**: `feat(data): add privacy, street rules, and checklist datasets`
+
+### Progression Summary
+Added `privacy_data.dart` (6 entries covering Prompt 3: Article 21, zones, BNS/IT Act, POCSO, commercial use, defamation).
+Added `street_data.dart` (6 entries covering Prompt 4: location awareness, candid ethics, dignity, de-escalation, publishing).
+Added `checklist_data.dart` (8 pre-shoot items) and `photora_data.dart` aggregator helper.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [d16292e] - 2026-12-31 11:34:00 IST
 
 - **Progression**: `f9c4c3d` --> `36919c6` --> `d16292e`
