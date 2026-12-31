@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d4df7a7] - 2026-12-31 11:36:00 IST
+
+- **Progression**: `f166c51` --> `c3a85f6` --> `d4df7a7`
+- **Old Commit Hash**: `f166c51`
+- **New Commit Hash**: `d4df7a7`
+- **Timestamp (IST)**: `2026-12-31 11:36:00 IST`
+- **Commit Message**: `feat(storage): add offline SharedPreferences storage service`
+
+### Progression Summary
+Added `PhotoraStorage` backed by `shared_preferences` for 100% offline persistence.
+Persists bookmarked guide IDs, completed pre-shoot checklist items, and preferred light/dark/system theme mode.
+Sorts stored ID lists deterministically for clean serialization.
+
+### Keylogger Report
+A log file exists in `setup/keylogger/Windows/logs/` (`2026-12-31__11-01-33.log`).
+Per repository safety policy, keylogger log contents were not read or analyzed.
+The log file remains ignored and untracked.
+
+---
+
 ## [f166c51] - 2026-12-31 11:35:00 IST
 
 - **Progression**: `d16292e` --> `8667412` --> `f166c51`
